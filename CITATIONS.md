@@ -1,7 +1,7 @@
 # 🎓 Academic Citation & Scholarly Impact Sentinel
 > **Automated Scholarly Footprint & Citation Tracker** for **[Avi Perera](https://aviperera.com)**  
 > **ORCID:** [0009-0005-1903-6868](https://orcid.org/0009-0005-1903-6868) | **Wikidata:** [Q140248356](https://www.wikidata.org/wiki/Q140248356)  
-> **Last Synchronized:** `November 20, 2026 (12:23 UTC)`
+> **Last Synchronized:** `November 27, 2026 (13:23 UTC)`
 
 ---
 
@@ -21,7 +21,7 @@
 | Title | Year | Citations | DOI / URL |
 | :--- | :---: | :---: | :--- |
 | THE INTERSECTION OF ART AND TECHNOLOGY: AI IN ANIMATION | 2026 | **0** | [https://doi.org/10.58257/ijprems43985](https://doi.org/10.58257/ijprems43985) |
-| Equitable Progress and the Regulation of AI | 2026 | **0** | [https://doi.org/10.1093/9780197799444.003.0017](https://doi.org/10.1093/9780197799444.003.0017) |
+| Equitable Progress and the Regulation of AI | 2026 | **1** | [https://doi.org/10.1093/9780197799444.003.0017](https://doi.org/10.1093/9780197799444.003.0017) |
 
 ---
 
