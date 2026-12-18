@@ -1,7 +1,7 @@
 # 🎓 Academic Citation & Scholarly Impact Sentinel
 > **Automated Scholarly Footprint & Citation Tracker** for **[Avi Perera](https://aviperera.com)**  
 > **ORCID:** [0009-0005-1903-6868](https://orcid.org/0009-0005-1903-6868) | **Wikidata:** [Q140248356](https://www.wikidata.org/wiki/Q140248356)  
-> **Last Synchronized:** `December 11, 2026 (20:21 UTC)`
+> **Last Synchronized:** `December 18, 2026 (10:14 UTC)`
 
 ---
 
